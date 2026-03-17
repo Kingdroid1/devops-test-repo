@@ -33,8 +33,8 @@ jobs:
           java-version: 17
           cache: gradle
 
-      - name: Build with Gradle
-        run: ./gradlew build -x test
+      # - name: Build with Gradle
+      #   run: ./gradlew build -x test
       
       # Set up Gcloud SDk
       - name: Gcloud SDk
