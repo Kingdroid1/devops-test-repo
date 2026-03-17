@@ -10,7 +10,7 @@ env:
   REPOSITORY: test-app-repo
   IMAGE_NAME: java-app
   CLUSTER_NAME: baz-test-cluster
-  CLUSTER_ZONE: europe-west2
+  CLUSTER_ZONE: europe-west2-a
   DEPLOYMENT_NAME: test-java-app-deployment
   CONTAINER_NAME: test-java-app
 
